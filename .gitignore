@@ -1,0 +1,112 @@
+# ==============================
+# STREAMING DATA INPUT (JSON)
+# ==============================
+stream_data/
+
+# ==============================
+# DATA LAKE — SERVING LAYER
+# ==============================
+# Praktikum 4 — hasil Spark streaming e-commerce
+data/serving/stream/
+
+# Praktikum 5 — hasil Spark streaming transportation
+data/serving/transportation/
+
+# Batch serving layer (Praktikum 3)
+data/serving/avg_transaction/
+data/serving/category_revenue/
+data/serving/total_revenue/
+data/serving/top_products/
+
+# ==============================
+# SPARK CHECKPOINTS & LOGS
+# ==============================
+# Praktikum 4 — checkpoint e-commerce streaming
+logs/stream_checkpoint/
+
+# Praktikum 5 — checkpoint transportation streaming
+data/checkpoints/
+
+# Spark internal files
+derby.log
+metastore_db/
+spark-warehouse/
+.spark-events/
+
+# ==============================
+# FILE DATA (ukuran besar)
+# ==============================
+*.parquet
+*.snappy.parquet
+*.avro
+*.orc
+
+# JSON di stream_data sudah dicakup oleh stream_data/ di atas
+# Jika ada file JSON konfigurasi yang ingin tetap di-commit,
+# tambahkan pengecualian seperti ini:
+# !config.json
+
+# ==============================
+# PYTHON
+# ==============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+
+# ==============================
+# VIRTUAL ENVIRONMENT
+# ==============================
+venv/
+env/
+.venv/
+.env/
+
+
+# ==============================
+# ENVIRONMENT VARIABLES
+# ==============================
+.env
+.env.local
+.env.production
+
+
+# ==============================
+# JUPYTER NOTEBOOK
+# ==============================
+.ipynb_checkpoints/
+*.ipynb
+
+
+# ==============================
+# VS CODE
+# ==============================
+.vscode/
+*.code-workspace
+
+
+# ==============================
+# STREAMLIT
+# ==============================
+.streamlit/secrets.toml
+
+
+# ==============================
+# OS FILES
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+
+# ==============================
+# LOGS
+# ==============================
+*.log
+logs/
